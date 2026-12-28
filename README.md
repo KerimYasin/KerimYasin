@@ -1,4 +1,4 @@
-### Merhaba, ben Kerim 👋
+### Merhaba, ben Kerim 
 
 Backend ve veri alanında projeler geliştiren bir üniversite öğrencisiyim.
 
